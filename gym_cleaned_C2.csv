@@ -1,0 +1,9 @@
+member,plan,fee,visits,join_date,age,join_month,days_member,fee_per_visit
+Riya,Gold,3000,22.0,2026-07-05,24,July,149,136.36
+Aman,Silver,1500,10.0,2026-07-18,31,July,136,150.0
+Kunal,Gold,3000,22.0,2026-08-02,28,August,121,136.36
+Sana,Silver,1500,15.0,2026-08-20,22,August,103,100.0
+Dev,Platinum,5000,28.0,2026-09-01,35,September,91,178.57
+Isha,Gold,3000,22.0,2026-09-15,27,September,77,136.36
+Neel,Silver,1500,8.0,2026-10-03,40,October,59,187.5
+Tara,Platinum,5000,25.0,2026-10-21,30,October,41,200.0
